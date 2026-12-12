@@ -47,3 +47,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+---
+
+Ludwig van Beethoven: Piano Sonata No. 14, Op. 27 No. 2, I. Adagio sostenuto. Public-domain note transcription via MuseTrainer public-domain MusicXML library: https://github.com/musetrainer/library/blob/master/scores/Sonate_No._14_Moonlight_1st_Movement.mxl . Converted to note events and synthesized locally by Nellies Glänta; no recording is used.
